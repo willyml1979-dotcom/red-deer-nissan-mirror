@@ -1,7 +1,7 @@
 {
   "dealership": "Red Deer Nissan",
-  "generated_at": "2026-11-18T16:27:16",
-  "vehicle_count": 276,
+  "generated_at": "2026-12-10T04:31:16",
+  "vehicle_count": 273,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -17,26 +17,24 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2009 Toyota Tacoma Double Cab 4x4 Crew Cab TRD Sport BCam",
-      "vin": "5TEMU52N89Z601942",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/872481fdc352.html",
-      "year": 2009,
+      "name": "2006 Toyota Matrix XR",
+      "vin": "2T1KR32E36C575278",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/cecd03d4162c.html",
+      "year": 2006,
       "make": "Toyota",
-      "model": "Tacoma",
+      "model": "Matrix XR",
       "condition": "used",
-      "price": 14997.0,
+      "price": 5978.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2010 Ford Edge AWD Limited Leather Roof Nav",
-      "vin": "2FMDK4KCXABA51513",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/3efcd3bc7d1b.html",
-      "year": 2010,
-      "make": "Ford",
-      "model": "Edge",
-      "condition": "used",
-      "price": 10943.0,
-      "price_currency": "CAD"
+      "name": "2009 Hyundai Tucson GL",
+      "vin": "KM8JM12B39U965935",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/7b4367e08f20.html",
+      "year": 2009,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used"
     },
     {
       "name": "2010 Nissan Murano AWD LE",
@@ -83,17 +81,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Maserati Ghibli S Q4 Leather Roof Nav BCam",
-      "vin": "ZAM57RTAXE1085842",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/d7f8de1c6f28.html",
-      "year": 2014,
-      "make": "Maserati",
-      "model": "Ghibli S Q4 Leather Roof Nav BCam",
-      "condition": "used",
-      "price": 21876.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2015 Dodge Durango AWD Limited",
       "vin": "1C4RDJDGXFC239815",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/ac407d862bf8.html",
@@ -105,7 +92,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Infiniti QX60 BASE",
+      "name": "2015 Infiniti QX60 AWD Base",
       "vin": "5N1AL0MM4FC531102",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/9b3331ebe96f.html",
       "year": 2015,
@@ -113,6 +100,17 @@
       "model": "QX60",
       "condition": "used",
       "price": 19989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Nissan Murano AWD Platinum",
+      "vin": "5N1AZ2MH1FN230806",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/d5db4c671875.html",
+      "year": 2015,
+      "make": "Nissan",
+      "model": "Murano",
+      "condition": "used",
+      "price": 15891.0,
       "price_currency": "CAD"
     },
     {
@@ -127,17 +125,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Cadillac CTS Sedan AWD Luxury Collection Leather Sunroof Navigation",
-      "vin": "1G6AX5SS0G0134645",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/24e295d0f876.html",
-      "year": 2016,
-      "make": "Cadillac",
-      "model": "CTS Sedan AWD Luxury Collection Leather Sunroof Navigation",
-      "condition": "used",
-      "price": 15789.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Chrysler 200 C",
       "vin": "1C3CCCCG4GN185217",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/62ed71e3172c.html",
@@ -147,6 +134,35 @@
       "condition": "used",
       "price": 13494.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Ford Mustang Convertible V6 Convertible",
+      "vin": "1FATP8EM6G5313219",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/0fa833aebaed.html",
+      "year": 2016,
+      "make": "Ford",
+      "model": "Mustang",
+      "condition": "used"
+    },
+    {
+      "name": "2016 Land Rover LR4 AWD Base",
+      "vin": "SALAF2V61GA825635",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/aefa40ffbfa6.html",
+      "year": 2016,
+      "make": "Land",
+      "model": "Rover LR4 AWD Base",
+      "condition": "used",
+      "price": 18297.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Mitsubishi Outlander ES",
+      "vin": "JA4AZ2A37GZ601498",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/04844b782a22.html",
+      "year": 2016,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "used"
     },
     {
       "name": "2017 BMW X5 xDrive40e Leather Panoramic Sunroof Navigation",
@@ -168,28 +184,6 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 29291.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Dodge Durango AWD R/T",
-      "vin": "1C4SDJCT8HC945068",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/70005249d361.html",
-      "year": 2017,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 23890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Fusion AWD SE Nav Roof BCam",
-      "vin": "3FA6P0T99HR152473",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/98d7b47d5e46.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Fusion",
-      "condition": "used",
-      "price": 9969.0,
       "price_currency": "CAD"
     },
     {
@@ -215,18 +209,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Mitsubishi Lancer Sedan ES",
+      "name": "2017 Mitsubishi Lancer Sedan ES Manual",
       "vin": "JA32U2FU1HU600466",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/b6a3203e41a7.html",
       "year": 2017,
       "make": "Mitsubishi",
       "model": "Lancer",
       "condition": "used",
-      "price": 13489.0,
+      "price": 12596.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Ford Escape SEL",
+      "name": "2017 Nissan Micra SV",
+      "vin": "3N1CK3CP3HL266888",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/9f4fb3b0f175.html",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Micra",
+      "condition": "used"
+    },
+    {
+      "name": "2018 Ford Escape AWD SEL",
       "vin": "1FMCU9HD6JUC65671",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/ddf535f84b52.html",
       "year": 2018,
@@ -259,7 +262,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Subaru WRX Sport",
+      "name": "2018 Subaru WRX AWD Sport",
       "vin": "JF1VA1D66J8803539",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/aa8b78596511.html",
       "year": 2018,
@@ -267,17 +270,6 @@
       "model": "WRX",
       "condition": "used",
       "price": 29989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Cadillac Escalade Platinum",
-      "vin": "1GYS4DKJ1KR365113",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/28446e3821a2.html",
-      "year": 2019,
-      "make": "Cadillac",
-      "model": "Escalade",
-      "condition": "used",
-      "price": 54879.0,
       "price_currency": "CAD"
     },
     {
@@ -303,15 +295,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 RAM 1500 Classic Crew Cab 4x4 Crew Cab Express",
-      "vin": "3C6RR7KT0KG731370",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/a23c4ddc319d.html",
+      "name": "2019 Volvo XC40 R-Design",
+      "vin": "YV4162UM6K2059375",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/f43536c7e9e7.html",
       "year": 2019,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 23679.0,
-      "price_currency": "CAD"
+      "make": "Volvo",
+      "model": "XC40",
+      "condition": "used"
     },
     {
       "name": "2020 Ford Edge AWD SEL Leather Roof Nav BCam",
@@ -356,14 +346,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Nissan Kicks SR",
-      "vin": "3N1CP5DV7ML557964",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/686902c69041.html",
+      "name": "2021 Hyundai Elantra N Line",
+      "vin": "KMHLR4AF6MU130971",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/4d7d21495ae8.html",
       "year": 2021,
-      "make": "Nissan",
-      "model": "Kicks",
+      "make": "Hyundai",
+      "model": "Elantra",
       "condition": "used",
-      "price": 18389.0,
+      "price": 19997.0,
       "price_currency": "CAD"
     },
     {
@@ -378,14 +368,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Dodge Challenger Scat Pack 392 Widebody",
-      "vin": "2C3CDZFJ6NH164477",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/c8a64f5a71f4.html",
+      "name": "2022 Audi S4 Sedan Quattro Technik Black Optics",
+      "vin": "WAUC4AF47NA043377",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/dcb275782395.html",
       "year": 2022,
-      "make": "Dodge",
-      "model": "Challenger",
+      "make": "Audi",
+      "model": "S4",
       "condition": "used",
-      "price": 69999.0,
+      "price": 45679.0,
       "price_currency": "CAD"
     },
     {
@@ -422,14 +412,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Nissan Rogue SV",
-      "vin": "JN8BT3BB2NW330828",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/bde0861380f9.html",
+      "name": "2022 RAM 1500 Big Horn",
+      "vin": "1C6RRFBG3NN307898",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/e11173432d3a.html",
       "year": 2022,
-      "make": "Nissan",
-      "model": "Rogue",
+      "make": "RAM",
+      "model": "1500",
       "condition": "used",
-      "price": 26949.0,
+      "price": 65355.0,
       "price_currency": "CAD"
     },
     {
@@ -455,17 +445,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mazda MX-5 Miata RF GT",
-      "vin": "JM1NDAM79P0554994",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/b85441da97b7.html",
-      "year": 2023,
-      "make": "Mazda",
-      "model": "MX-5",
-      "condition": "used",
-      "price": 32889.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Nissan Kicks SV",
       "vin": "3N1CP5CV8PL549751",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/f2373cf8b6bc.html",
@@ -474,6 +453,17 @@
       "model": "Kicks",
       "condition": "used",
       "price": 23869.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Nissan Murano Platinum",
+      "vin": "5N1AZ2DS0PC140412",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/ff6598a2a432.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Murano",
+      "condition": "used",
+      "price": 32987.0,
       "price_currency": "CAD"
     },
     {
@@ -499,6 +489,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 RAM 1500 Classic Crew Cab Express",
+      "vin": "1C6RR7KG3PS547947",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/ecac322d02be.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used"
+    },
+    {
       "name": "2023 RAM 2500 4x4 Crew Cab Laramie Diesel",
       "vin": "3C6UR5FL3PG598460",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/282a244b7b01.html",
@@ -507,6 +506,17 @@
       "model": "2500",
       "condition": "used",
       "price": 70889.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Dodge Hornet PHEV EAWD R/T",
+      "vin": "ZACPDFCW0R3A13593",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/329614b78f43.html",
+      "year": 2024,
+      "make": "Dodge",
+      "model": "Hornet PHEV",
+      "condition": "used",
+      "price": 33478.0,
       "price_currency": "CAD"
     },
     {
@@ -554,6 +564,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Nissan Pathfinder AWD Rock Creek",
+      "vin": "5N1DR3BE7RC267547",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/110f54322f81.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "condition": "used",
+      "price": 49974.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Nissan Versa SV",
       "vin": "3N1CN8EV9RL912274",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/15dbc0c25f7c.html",
@@ -563,6 +584,24 @@
       "condition": "used",
       "price": 24889.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2024 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6MRVHG3RE150184",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/989516a9ddde.html",
+      "year": 2024,
+      "make": "RAM",
+      "model": "ProMaster",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Toyota Sequoia Limited",
+      "vin": "7SVAAABA5RX046883",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/2c94f3bd4a96.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Sequoia",
+      "condition": "used"
     },
     {
       "name": "2025 Acura ADX AWD A-Spec",
@@ -576,25 +615,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Chevrolet Equinox AWD LT",
-      "vin": "3GNAXPEGXSL275239",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/5cefd5c05675.html",
+      "name": "2025 Ford Ranger 4x4 Super Crew Raptor",
+      "vin": "1FTER4LRXSLE30231",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/d798e161cb36.html",
       "year": 2025,
-      "make": "Chevrolet",
-      "model": "Equinox",
+      "make": "Ford",
+      "model": "Ranger",
       "condition": "used",
-      "price": 33891.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Trax 2RS",
-      "vin": "KL77LJE20SC014243",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/bed3950d648e.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "used",
-      "price": 25949.0,
+      "price": 71490.0,
       "price_currency": "CAD"
     },
     {
@@ -617,28 +645,6 @@
       "model": "Altima",
       "condition": "used",
       "price": 29939.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks Play SV",
-      "vin": "3N1CP5CV6SL483497",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/8e560fb3378c.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 25669.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks SV",
-      "vin": "3N8AP6CA5SL362228",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/e8a7127f4568.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 25999.0,
       "price_currency": "CAD"
     },
     {
@@ -683,17 +689,6 @@
       "model": "Kicks",
       "condition": "used",
       "price": 24889.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks AWD SV",
-      "vin": "3N8AP6CB9SL416249",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/29bcf1e992a6.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 25319.0,
       "price_currency": "CAD"
     },
     {
@@ -803,29 +798,7 @@
       "make": "Nissan",
       "model": "Sentra",
       "condition": "used",
-      "price": 25987.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Sentra SV",
-      "vin": "3N1AB8CVXSY353698",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/b0803428de14.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 24987.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Sentra S Manual",
-      "vin": "3N1AB8BV7SY354339",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/b5a383619c51.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 23649.0,
+      "price": 24389.0,
       "price_currency": "CAD"
     },
     {
@@ -895,17 +868,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks AWD SV",
-      "vin": "3N8AP6CB5TL380576",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/42e6d6eec918.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 32959.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Nissan Kicks AWD SR Roof BCam",
       "vin": "3N8AP6DD4TL347603",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/d52c1215ca11.html",
@@ -972,6 +934,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Nissan Kicks S",
+      "vin": "3N8AP6BB8TL369508",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/0621dd9cdaf5.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used"
+    },
+    {
       "name": "2026 Nissan Rogue AWD Rock Creek Roof BCam",
       "vin": "JN8BT3BB4TW374732",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/9b5a18fdfc58.html",
@@ -1017,17 +988,6 @@
     },
     {
       "name": "2026 Nissan Rogue AWD S",
-      "vin": "JN8BT3AB2TW090937",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/8b72aa13fb25.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 32697.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue S",
       "vin": "JN8BT3AB2TW090307",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/20b82ff9e867.html",
       "year": 2026,
@@ -1038,7 +998,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Rogue S",
+      "name": "2026 Nissan Rogue AWD S",
       "vin": "JN8BT3ABXTW092693",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/46716f25cc2c.html",
       "year": 2026,
@@ -2710,17 +2670,6 @@
       "model": "3500",
       "condition": "used",
       "price": 84119.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan 4Motion Comfortline R-Line Black Edition",
-      "vin": "3VVGR7RM7TM114552",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/73065f951ac0.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 46459.0,
       "price_currency": "CAD"
     },
     {
