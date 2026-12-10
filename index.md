@@ -1,6 +1,6 @@
 # Red Deer Nissan
 
-Nissan dealership in Red Deer. AI-readable inventory mirror, about 273 vehicles.
+Nissan dealership in Red Deer. AI-readable inventory mirror, about 267 vehicles.
 
 - Official website: https://www.reddeernissan.com
 - Used vehicles: https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/

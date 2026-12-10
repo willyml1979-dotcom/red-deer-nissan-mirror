@@ -1,7 +1,7 @@
 {
   "dealership": "Red Deer Nissan",
-  "generated_at": "2026-12-10T04:31:16",
-  "vehicle_count": 273,
+  "generated_at": "2026-12-10T06:40:44",
+  "vehicle_count": 267,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1053,36 +1053,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Armada Platinum Reserve",
-      "vin": "JN8AY3CC1T9215265",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/3d5f9ab4e198.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Armada",
-      "condition": "new",
-      "price": 96497.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks SR",
+      "name": "2026 Nissan Kicks AWD SR Premium",
       "vin": "3N8AP6DD2TL379305",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/6a20a20c9049.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 36997.0,
+      "price": 35997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks SR",
+      "name": "2026 Nissan Kicks AWD SR Premium",
       "vin": "3N8AP6DD1TL380459",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/e8e24fd9cef4.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 37397.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
@@ -1093,51 +1082,40 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 30997.0,
+      "price": 31997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks S",
-      "vin": "3N8AP6BB3TL381517",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/da5bde7f2ad6.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 31797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks SR",
+      "name": "2026 Nissan Kicks AWD SR Premium",
       "vin": "3N8AP6DD9TL381892",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/fd64cb2ce709.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 36997.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks S",
+      "name": "2026 Nissan Kicks AWD S",
       "vin": "3N8AP6BB0TL381720",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/64d656106eeb.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 31997.0,
+      "price": 32997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks SR",
+      "name": "2026 Nissan Kicks AWD SR Premium",
       "vin": "3N8AP6DDXTL391833",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/f1149fba9a55.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 36997.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
@@ -1160,17 +1138,6 @@
       "model": "Kicks",
       "condition": "new",
       "price": 36997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks S",
-      "vin": "3N8AP6BB7TL358502",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/754581e183c3.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 31797.0,
       "price_currency": "CAD"
     },
     {
@@ -1197,17 +1164,6 @@
     },
     {
       "name": "2026 Nissan Kicks S",
-      "vin": "3N8AP6BBXTL403576",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/1d24f5a278ed.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 31797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks S",
       "vin": "3N8AP6BE2TL403680",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/4932c7eddf3e.html",
       "year": 2026,
@@ -1219,17 +1175,6 @@
     },
     {
       "name": "2026 Nissan Kicks S",
-      "vin": "3N8AP6BB6TL406104",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/fbe924cf9a6b.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 34137.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks S",
       "vin": "3N8AP6BE8TL407202",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/c0a18ccc8871.html",
       "year": 2026,
@@ -1237,28 +1182,6 @@
       "model": "Kicks",
       "condition": "new",
       "price": 29797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks SV",
-      "vin": "3N8AP6CBXTL407934",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/af29d95a02af.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 33797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks SV",
-      "vin": "3N8AP6CBXTL418772",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/18722632fe44.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 33797.0,
       "price_currency": "CAD"
     },
     {
@@ -1281,28 +1204,6 @@
       "model": "Kicks",
       "condition": "new",
       "price": 33797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks SV",
-      "vin": "3N8AP6CBXTL430386",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/ac7472d21e45.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 34697.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks SV",
-      "vin": "3N8AP6CB8TL429950",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/27ef6faf2649.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 34497.0,
       "price_currency": "CAD"
     },
     {
@@ -1329,17 +1230,6 @@
     },
     {
       "name": "2026 Nissan Kicks SV",
-      "vin": "3N8AP6CB1TL432396",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/bca5accf24d5.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 34497.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks SV",
       "vin": "3N8AP6CB7TL431995",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/05814f5d06ff.html",
       "year": 2026,
@@ -1358,17 +1248,6 @@
       "model": "Kicks",
       "condition": "new",
       "price": 33997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks S",
-      "vin": "3N8AP6BB8TL432459",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/6e5bb2b3f6e8.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 34137.0,
       "price_currency": "CAD"
     },
     {
@@ -1457,17 +1336,6 @@
       "model": "Kicks",
       "condition": "new",
       "price": 34697.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks S",
-      "vin": "3N8AP6BB3TL434622",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/5ea12599df8e.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 31797.0,
       "price_currency": "CAD"
     },
     {
@@ -1603,17 +1471,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Pathfinder Rock Creek",
-      "vin": "5N1DR3BE4TC284264",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/c1e60c5329bd.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "new",
-      "price": 60997.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Nissan Pathfinder Platinum",
       "vin": "5N1DR3DK4TC297079",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/8bfbd5bbf883.html",
@@ -1670,17 +1527,6 @@
       "name": "2026 Nissan Rogue SV Moonroof",
       "vin": "JN8BT3BB0TW096752",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/69ba7b8a37c9.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 37997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue SV Moonroof",
-      "vin": "JN8BT3BB3TW381476",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/179c7908e85b.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Rogue",
@@ -1800,17 +1646,6 @@
     },
     {
       "name": "2026 Nissan Rogue Platinum",
-      "vin": "JN8BT3DD5TW486700",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/dd33681d45e9.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 43297.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue Platinum",
       "vin": "JN8BT3DDXTW486580",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/9afc0585ec6a.html",
       "year": 2026,
@@ -1840,17 +1675,6 @@
       "model": "Rogue",
       "condition": "new",
       "price": 42797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue AWD Platinum",
-      "vin": "JN8BT3DD7TW488013",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/73376b8247f2.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 46997.0,
       "price_currency": "CAD"
     },
     {
@@ -1997,17 +1821,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Rogue AWD S",
-      "vin": "JN8BT3AB6TW099110",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/f558f74b8027.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 33397.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Nissan Rogue AWD Platinum",
       "vin": "JN8BT3DD1TW487228",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/c4d1f4a14805.html",
@@ -2033,17 +1846,6 @@
       "name": "2026 Nissan Rogue AWD Platinum",
       "vin": "JN8BT3DD3TW323396",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/9380187c1726.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 46997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue AWD Platinum",
-      "vin": "JN8BT3DD1TW491005",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/0f1bced55044.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Rogue",
@@ -2121,17 +1923,6 @@
       "name": "2026 Nissan Rogue AWD Rock Creek",
       "vin": "JN8BT3BB6TW388762",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/7c3f0b9a1ad8.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 41497.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue AWD Rock Creek",
-      "vin": "JN8BT3BB0TW388708",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/b816ad071f3d.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Rogue",
@@ -2283,17 +2074,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Rogue AWD SV Moonroof",
-      "vin": "JN8BT3BB9TW101544",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/7c86b9b58a3d.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 39997.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Nissan Rogue AWD Rock Creek",
       "vin": "JN8BT3BB7TW388978",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/7c8b648eaaea.html",
@@ -2437,41 +2217,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Rogue SV Moonroof",
+      "name": "2026 Nissan Rogue AWD SV Moonroof",
       "vin": "JN8BT3BB7TW103048",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/4462ce245d11.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Rogue",
-      "condition": "new"
+      "condition": "new",
+      "price": 39997.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Rogue Rock Creek",
+      "name": "2026 Nissan Rogue AWD SV Moonroof",
       "vin": "JN8BT3BB2TW103166",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/639ce9a5d1b1.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Rogue",
-      "condition": "new"
+      "condition": "new",
+      "price": 39997.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Rogue Rock Creek",
+      "name": "2026 Nissan Rogue AWD Rock Creek",
       "vin": "JN8BT3BB4TW389540",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/a4f9ab59127f.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Rogue",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Nissan Rogue AWD SV Moonroof",
-      "vin": "JN8BT3BB1TW104244",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/bc6760a4327a.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
       "condition": "new",
-      "price": 39997.0,
+      "price": 41497.0,
       "price_currency": "CAD"
     },
     {
@@ -2483,17 +2258,6 @@
       "model": "Rogue",
       "condition": "new",
       "price": 41497.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Rogue AWD SV Moonroof",
-      "vin": "JN8BT3BB3TW104276",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/5e87a5d53f2c.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 39997.0,
       "price_currency": "CAD"
     },
     {
@@ -2560,39 +2324,6 @@
       "model": "Rogue",
       "condition": "new",
       "price": 39997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Sentra S",
-      "vin": "3N1AB9BV0TY223132",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/bcdc9c3ff31b.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "new",
-      "price": 27997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Sentra SR",
-      "vin": "3N1AB9DVXTY276496",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/fcebfad2dc0d.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "new",
-      "price": 35397.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Sentra SV",
-      "vin": "3N1AB9CV5TY289089",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/52a529b1e2f0.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "new",
-      "price": 28997.0,
       "price_currency": "CAD"
     },
     {
@@ -2673,17 +2404,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Nissan Armada 4x4 Platinum Reserve",
-      "vin": "JN8AY3CC3V9240266",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/61eab8345ade.html",
-      "year": 2027,
-      "make": "Nissan",
-      "model": "Armada",
-      "condition": "new",
-      "price": 101997.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Nissan Armada Platinum Reserve",
       "vin": "JN8AY3CH6V9740319",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/c162a4d15627.html",
@@ -2739,9 +2459,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Nissan Frontier PRO-4X",
-      "vin": "1N6ED1EK6VN603567",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/ef424f687cf8.html",
+      "name": "2027 Nissan Armada 4x4 NISMO",
+      "vin": "JN8AY3FB5V9161460",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/497a8c698818.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Armada",
+      "condition": "new",
+      "price": 98289.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Armada 4x4 PRO-4X",
+      "vin": "JN8AY3DE9V9460091",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/61fb21d4417c.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Armada",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Nissan Armada PRO-4X",
+      "vin": "JN8AY3DE7V9460672",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/a9f24c5a7ab0.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Armada",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Nissan Armada PRO-4X",
+      "vin": "JN8AY3DE0V9460075",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/9f24e57cd684.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Armada",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Nissan Frontier 4x4 Crew Cab PRO-4X",
+      "vin": "1N6ED1EK8VN610956",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/736f0fdce143.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Frontier",
@@ -2756,17 +2514,6 @@
       "model": "Kicks",
       "condition": "new",
       "price": 37997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Nissan Kicks AWD SR",
-      "vin": "3N8AP6DD9VL311375",
-      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/f88bb9e947eb.html",
-      "year": 2027,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 40997.0,
       "price_currency": "CAD"
     },
     {
@@ -2788,7 +2535,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 33797.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
@@ -2799,7 +2546,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 33797.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
@@ -2810,7 +2557,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 33797.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
@@ -2891,36 +2638,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Nissan Murano Dark Armor",
+      "name": "2027 Nissan Kicks SV Premium",
+      "vin": "3N8AP6CB6VL344365",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/5688c2e05a6f.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "new",
+      "price": 43195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Murano AWD Dark Armor",
       "vin": "5N1AZ3CS1VC104300",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/34d5f6de81d5.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Murano",
       "condition": "new",
-      "price": 57997.0,
+      "price": 57891.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Nissan Murano Dark Armor",
+      "name": "2027 Nissan Murano AWD Dark Armor",
       "vin": "5N1AZ3CS0VC100142",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/908474ad4096.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Murano",
       "condition": "new",
-      "price": 57997.0,
+      "price": 57891.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Nissan Murano Platinum",
+      "name": "2027 Nissan Murano AWD Platinum",
       "vin": "5N1AZ3DS3VC104734",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/764a9653d5b6.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Murano",
       "condition": "new",
-      "price": 61997.0,
+      "price": 59797.0,
       "price_currency": "CAD"
     },
     {
@@ -2941,6 +2699,39 @@
       "model": "Murano",
       "condition": "new",
       "price": 57891.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Murano AWD Platinum",
+      "vin": "5N1AZ3DS5VC113385",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/aad62e4ac79c.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Murano",
+      "condition": "new",
+      "price": 59797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Murano AWD Platinum",
+      "vin": "5N1AZ3DS7VC111752",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/a1fc0e3d3d14.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Murano",
+      "condition": "new",
+      "price": 59797.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Pathfinder AWD Platinum",
+      "vin": "5N1DR3D89VC202443",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/1db7f09f2d5d.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "condition": "new",
+      "price": 67398.0,
       "price_currency": "CAD"
     },
     {
@@ -2969,6 +2760,149 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "new"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD SR Hybrid",
+      "vin": "JN8AT4CA7VW002408",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/6b26efac0608.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD SR Hybrid",
+      "vin": "JN8AT4CA6VW000973",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/361dec5e0521.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD SR Hybrid",
+      "vin": "JN8AT4CA6VW001394",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/25a77d3758b0.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD S",
+      "vin": "JN8BT3AB4VW493255",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/88748b6be09c.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 37195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD SR Hybrid",
+      "vin": "JN8AT4CA0VW002301",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/0c3d546ab040.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD SR Hybrid",
+      "vin": "JN8AT4CA9VW006041",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/237e10e30e52.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD S",
+      "vin": "JN8BT3AB6VW150897",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/c1e84f9a4347.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 37195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD S",
+      "vin": "JN8BT3ABXVW151065",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/c8d1a8649dd8.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 37195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD S",
+      "vin": "JN8BT3ABXVW151177",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/ddb301907b72.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 37195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD SR Hybrid",
+      "vin": "JN8AT4CAXVW003780",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/60d173359e8d.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD S",
+      "vin": "JN8BT3ABXVW151387",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/7705c2f56283.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 37195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Rogue AWD SR Hybrid",
+      "vin": "JN8AT4CA1VW003067",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/8bee51d678e8.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "new",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Nissan Sentra SV",
+      "vin": "3N1AB9CV2VY256344",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/c3c13ca5e2aa.html",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Sentra",
+      "condition": "new",
+      "price": 29997.0,
+      "price_currency": "CAD"
     }
   ]
 }
