@@ -1,7 +1,7 @@
 {
   "dealership": "Red Deer Nissan",
-  "generated_at": "2026-12-10T06:40:44",
-  "vehicle_count": 267,
+  "generated_at": "2026-12-11T01:27:26",
+  "vehicle_count": 270,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -125,12 +125,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Chrysler 200 C",
+      "name": "2016 Chrysler 200 C Leather Roof Nav BCam",
       "vin": "1C3CCCCG4GN185217",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/62ed71e3172c.html",
       "year": 2016,
       "make": "Chrysler",
-      "model": "200 C",
+      "model": "200 C Leather Roof Nav BCam",
       "condition": "used",
       "price": 13494.0,
       "price_currency": "CAD"
@@ -292,6 +292,17 @@
       "model": "Pathfinder",
       "condition": "used",
       "price": 27491.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Nissan Qashqai SV",
+      "vin": "JN1BJ1CR1KW331176",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/39384be7abd6.html",
+      "year": 2019,
+      "make": "Nissan",
+      "model": "Qashqai",
+      "condition": "used",
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
@@ -489,6 +500,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Nissan Rogue Platinum",
+      "vin": "JN8BT3DD1PW302388",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/f051977782b7.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used"
+    },
+    {
       "name": "2023 RAM 1500 Classic Crew Cab Express",
       "vin": "1C6RR7KG3PS547947",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/ecac322d02be.html",
@@ -633,7 +653,7 @@
       "make": "Hyundai",
       "model": "Sonata",
       "condition": "used",
-      "price": 42995.0,
+      "price": 32289.0,
       "price_currency": "CAD"
     },
     {
@@ -810,6 +830,17 @@
       "model": "Sentra",
       "condition": "used",
       "price": 25669.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Subaru Crosstrek Limited",
+      "vin": "JF2GUHNC7S8235179",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/fd19eb7e793e.html",
+      "year": 2025,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 950.0,
       "price_currency": "CAD"
     },
     {
