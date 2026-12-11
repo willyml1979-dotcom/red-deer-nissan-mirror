@@ -1,7 +1,7 @@
 {
   "dealership": "Red Deer Nissan",
-  "generated_at": "2026-12-11T01:27:26",
-  "vehicle_count": 270,
+  "generated_at": "2026-12-11T02:05:29",
+  "vehicle_count": 272,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -445,6 +445,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Chrysler Pacifica Touring L",
+      "vin": "2C4RC1BGXPR507504",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/e772b4c1472d.html",
+      "year": 2023,
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "condition": "new"
+    },
+    {
       "name": "2023 Kia Sportage LX",
       "vin": "KNDPU3AF5P7048330",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/used/f7879b61c7be.html",
@@ -613,6 +622,15 @@
       "make": "RAM",
       "model": "ProMaster",
       "condition": "used"
+    },
+    {
+      "name": "2024 RAM 1500 Big Horn",
+      "vin": "1C6SRFFT1RN214974",
+      "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/b0b98bd68c8b.html",
+      "year": 2024,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new"
     },
     {
       "name": "2024 Toyota Sequoia Limited",
@@ -1157,29 +1175,29 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 32797.0,
+      "price": 34897.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks SR",
+      "name": "2026 Nissan Kicks AWD SR Premium",
       "vin": "3N8AP6DD8TL393516",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/a679398182a7.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 36997.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks SV",
+      "name": "2026 Nissan Kicks AWD SV Premium",
       "vin": "3N8AP6CB7TL333971",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/f06e49595b99.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 34797.0,
+      "price": 35398.0,
       "price_currency": "CAD"
     },
     {
@@ -1190,7 +1208,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 29597.0,
+      "price": 29997.0,
       "price_currency": "CAD"
     },
     {
@@ -1201,7 +1219,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 30697.0,
+      "price": 31997.0,
       "price_currency": "CAD"
     },
     {
@@ -1212,7 +1230,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 29797.0,
+      "price": 29997.0,
       "price_currency": "CAD"
     },
     {
@@ -1223,29 +1241,29 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 29577.0,
+      "price": 29997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks SV",
+      "name": "2026 Nissan Kicks AWD SV",
       "vin": "3N8AP6CB5TL429713",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/533befa2948c.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 33797.0,
+      "price": 34897.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks SR",
+      "name": "2026 Nissan Kicks AWD SR Premium",
       "vin": "3N8AP6DD0TL433295",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/481677f1a090.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 36997.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
@@ -1256,29 +1274,29 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 29577.0,
+      "price": 29997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks SV",
+      "name": "2026 Nissan Kicks AWD SV",
       "vin": "3N8AP6CB7TL431995",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/05814f5d06ff.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 34497.0,
+      "price": 34897.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Kicks SV",
+      "name": "2026 Nissan Kicks AWD SV",
       "vin": "3N8AP6CB3TL432335",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/ca9f93e64f28.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 33997.0,
+      "price": 34897.0,
       "price_currency": "CAD"
     },
     {
@@ -1289,7 +1307,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "new",
-      "price": 29797.0,
+      "price": 29997.0,
       "price_currency": "CAD"
     },
     {
@@ -2358,14 +2376,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Nissan Sentra SR",
+      "name": "2026 Nissan Sentra SR Premium",
       "vin": "3N1AB9DV7TY290811",
       "url": "https://willyml1979-dotcom.github.io/red-deer-nissan-mirror/new/a8dfce177996.html",
       "year": 2026,
       "make": "Nissan",
       "model": "Sentra",
       "condition": "new",
-      "price": 34497.0,
+      "price": 34897.0,
       "price_currency": "CAD"
     },
     {
@@ -2376,7 +2394,7 @@
       "make": "Nissan",
       "model": "Sentra",
       "condition": "new",
-      "price": 29997.0,
+      "price": 28997.0,
       "price_currency": "CAD"
     },
     {
